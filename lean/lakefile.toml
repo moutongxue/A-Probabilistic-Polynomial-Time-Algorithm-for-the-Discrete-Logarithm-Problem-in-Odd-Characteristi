@@ -1,0 +1,15 @@
+name = "finite_field_lemmas"
+version = "0.1.0"
+defaultTargets = ["FieldLemmas"]
+
+[leanOptions]
+warningAsError = true
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "9d581dfff2e41de989072ea63abf3daf69311520"
+
+[[lean_lib]]
+name = "FieldLemmas"
+roots = ["FieldLemmas", "FFGram", "FFToeplitz", "FFCertificate", "FFIntersection", "FFIndicator", "FFCarry", "FFLifting", "FFOrbit", "FFDecay", "FFProjectors", "FFNewton"]
